@@ -13,7 +13,7 @@ st.set_page_config(
     layout="wide"
 )
 
-API_URL = "http://localhost:8000"
+API_URL = "https://mental-health-score-wq99.onrender.com"
 
 # -----------------------------------------------------------------------------
 # Clean & Warm Dark UI Styling
